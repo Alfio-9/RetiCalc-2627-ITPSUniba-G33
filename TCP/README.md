@@ -10,7 +10,7 @@
 ---
 
 ## Sistema Operativo di Sviluppo e Test
-- **Sistema Operativo:** Windows 11
+- **Sistema Operativo:** Windows 11, Linux Arch
 - **Compilatore / Ambiente:** GCC (MinGW-w64) / Eclipse IDE for C/C++ Developers (CDT)
 
 ---
