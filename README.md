@@ -3,9 +3,9 @@
 Repository per la consegna delle esercitazioni di laboratorio del corso di **Reti di Calcolatori** (Prof.ssa Nicole Novielli) - ITPS Università degli Studi di Bari Aldo Moro.
 
 ## Componenti del Gruppo
-- **Nome Cognome** - Matricola: `859199` - GitHub: `@niko6039`
-- **Nome Cognome** - Matricola: `860862` - GitHub: `@Alfio-9`
-- **Nome Cognome** - Matricola: `864271` - GitHub: `@Virweb`
+- **Nicolò Tauro** - Matricola: `859199` - GitHub: `@niko6039`
+- **Alfio Tani** - Matricola: `860862` - GitHub: `@Alfio-9`
+- **Mattia Prezioso** - Matricola: `864271` - GitHub: `@Virweb`
 
 
 ## Struttura della Repository
