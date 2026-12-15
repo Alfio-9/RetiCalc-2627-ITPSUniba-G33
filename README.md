@@ -15,7 +15,12 @@ Repository per la consegna delle esercitazioni di laboratorio del corso di **Ret
 │   ├── README.md              # Documentazione specifica e SO usato per la prova TCP
 │   ├── clientTCP_G33/         # Progetto Eclipse Client TCP (solo sorgenti)
 │   └── serverTCP_G33/         # Progetto Eclipse Server TCP (solo sorgenti)
-└── UDP/                       # Predisposta per la successiva prova UDP
+└── UDP/
+│   ├── clientUDP_G33/         # Progetto Eclipse Client UDP (solo sorgenti)
+│   ├── serverUDP_G33/         # Progetto Eclipse Server UDP (solo sorgenti)
+└── DNS/
+│   ├── clientDNS_G33/         # Progetto Eclipse Client DNS (solo sorgenti)
+│   └── serverDNS_G33/         # Progetto Eclipse Server DNS (solo sorgenti)
 ```
 
 > **Nota:** Come da linee guida di consegna, la repository include esclusivamente i file sorgente (`.c`, `.h`) e non contiene binari o file eseguibili compilati.
